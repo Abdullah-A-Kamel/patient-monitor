@@ -1,0 +1,19 @@
+name: patient_monitor_app
+description: Companion app for the ESP32-CAM patient monitor (readings, SOS video, per-device password).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.4
+  share_plus: ^10.1.4
+  wakelock_plus: ^1.2.8
+
+flutter:
+  uses-material-design: true
